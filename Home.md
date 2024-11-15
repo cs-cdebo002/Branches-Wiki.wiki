@@ -4,7 +4,7 @@
 
 Welcome to the test wiki!
 
-This is the home page for test: a place to practice writing GitHub Wikis for an assignment.
+This is the home page for Branches: a social media website for families looking for more privacy and control over who gets to see their loved ones.
 
 ## Table of Contents
 [Glossary & Definitions](https://github.com/cs-cdebo002/test/wiki/Glossary-&-Defintions)
