@@ -8,6 +8,8 @@ This is the home page for Branches: a social media website for families looking 
 
 ## Table of Contents
 
+[Signup and Logging in](https://github.com/cs-cdebo002/Branches-Wiki/wiki/Signup-Login)
+
 [Family Verification](https://github.com/cs-cdebo002/Branches-Wiki/wiki/Family-Verification)
 
 [Glossary & Definitions](https://github.com/cs-cdebo002/test/wiki/Glossary-&-Defintions)
