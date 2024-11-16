@@ -12,6 +12,8 @@ This is the home page for Branches: a social media website for families looking 
 
 [Family Verification](https://github.com/cs-cdebo002/Branches-Wiki/wiki/Family-Verification)
 
+[Posting and Sharing](https://github.com/cs-cdebo002/Branches-Wiki/wiki/Posting-and-Sharing)
+
 [Glossary & Definitions](https://github.com/cs-cdebo002/test/wiki/Glossary-&-Defintions)
 
 [References](https://github.com/cs-cdebo002/test/wiki/References)
