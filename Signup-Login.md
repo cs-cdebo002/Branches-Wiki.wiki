@@ -1,0 +1,1 @@
+The process of signing up and logging is simple!
